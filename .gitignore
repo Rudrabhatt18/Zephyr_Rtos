@@ -1,0 +1,16 @@
+# Ignore the Zephyr build output directory
+build/
+
+# Ignore Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore local IDE configurations
+.vscode/
+.idea/
+
+# Ignore temporary compilation files
+*.o
+*.d
+*.obj
